@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node/React dependencies
+node_modules/
+dist/
+build/
+.DS_Store
+
+# Local uploads & database
+uploads/
+*.db
